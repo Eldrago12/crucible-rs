@@ -1,0 +1,7 @@
+apiVersion: crucible.dev/v1
+kind: S3Bucket
+metadata:
+  name: my-crucible-demo-bucket
+spec:
+  bucketName: my-crucible-demo-bucket
+  region: us-east-1
